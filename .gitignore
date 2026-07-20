@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+.streamlit/secrets.toml
+
+# Public repository safety
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+credentials*.json
+service-account*.json
+outputs/

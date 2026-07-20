@@ -1,0 +1,41 @@
+﻿brand,group,name,hex,rgb,status,source,notes
+Cleva,2026 核心网页色,Black,#000000,"0, 0, 0",当前规范,2026 指南第 6 页,
+Cleva,2026 核心网页色,White,#FFFFFF,"255, 255, 255",当前规范,2026 指南第 6 页,
+Cleva,2026 核心网页色,Gold,#C8A768,"200, 167, 104",当前规范,2026 指南第 6 页,用于促销或 Add to basket 等重点提示
+Cleva,2026 核心网页色,Dark Grey,#7A7A7A,"122, 122, 122",当前规范,2026 指南第 6 页,
+Cleva,2026 核心网页色,Mid Grey,#ABABAB,"171, 171, 171",当前规范,2026 指南第 6 页,
+Cleva,2026 核心网页色,Light Grey,#F2F2F2,"242, 242, 242",当前规范,2026 指南第 6 页,
+Vacmaster,2026 主品牌色,Vacmaster Blue,#005EB8,"0, 94, 184",当前规范,2026 指南第 14 页,公司旧文件主蓝像素常见为 #005CB9，存在版本差异
+Vacmaster,2026 主品牌色,Black,#000000,"0, 0, 0",当前规范,2026 指南第 14 页,
+Vacmaster,系列/功能 Logo,Feature Grey,#8B9091,"139, 144, 145",当前规范,2026 指南第 15 页,EasyClean 辅助灰
+Vacmaster,Premium Floorcare,Premium Blue 1,#1A3E74,"26, 62, 116",当前规范,2026 指南第 19 页,
+Vacmaster,Premium Floorcare,Premium Blue 2,#0F1B29,"15, 27, 41",当前规范,2026 指南第 19 页,
+Vacmaster,Premium Floorcare,Premium Blue 3,#1F3751,"31, 55, 81",当前规范,2026 指南第 19 页,
+Vacmaster,Infographics,Light Grey,#F2F2F2,"242, 242, 242",当前规范（已规范化）,2026 指南第 20 页,指南写成 #f2f2f2f2，疑似 8 位 HEX/排版错误；此处按 RGB 规范为 #F2F2F2
+Vacmaster,Infographics,Blue,#005EB8,"0, 94, 184",当前规范,2026 指南第 20 页,
+Vacmaster,Infographics,Grass Green,#8BBF5F,"139, 191, 95",当前规范,2026 指南第 20 页,
+Vacmaster,Infographics,Brown Overlay,#9A8479,"154, 132, 121",需品牌确认,2026 指南第 20 页,指南 RGB 为 154/132/121，但 HEX 误重复为 #8BBF5F；此处按 RGB 换算 #9A8479
+Vacmaster,Infographics,Highlight Yellow,#F2AF32,"242, 175, 50",当前规范,2026 指南第 20 页,
+Vacmaster,Infographics,Black,#000000,"0, 0, 0",当前规范,2026 指南第 20 页,
+LawnMaster,2026 主品牌色,LawnMaster Orange,#FF6A13,"255, 106, 19",当前规范,2026 指南第 25 页,公司 2018 PNG 为 #E37226，不等于 2026 指南色
+LawnMaster,2026 主品牌色,Black,#000000,"0, 0, 0",当前规范,2026 指南第 25 页,
+LawnMaster,Premium Garden,Light Grey,#9F9F9F,"159, 159, 159",当前规范,2026 指南第 29 页,
+LawnMaster,Premium Garden,Dark Grey,#424242,"65, 65, 65",当前规范,2026 指南第 29 页,PDF 文字 RGB 显示 65/65/65，对应 #414141；指南同时写 #424242，需品牌确认细微差异
+LawnMaster,Infographics,Light Grey,#F2F2F2,"242, 242, 242",当前规范（已规范化）,2026 指南第 30 页,指南写成 #f2f2f2f2，按 RGB 规范化
+LawnMaster,Infographics,Grass Green,#8BBF5F,"139, 191, 95",当前规范,2026 指南第 30 页,
+LawnMaster,Infographics,Dark Grey,#4D4D4D,"77, 77, 77",当前规范,2026 指南第 30 页,
+LawnMaster,Infographics,Brown,#A67C52,"156, 124, 82",需品牌确认,2026 指南第 30 页,RGB 156/124/82 实际换算 #9C7C52，指南写 #A67C52；存在差异
+LawnMaster,Infographics,Orange,#FF6A13,"255, 106, 19",当前规范,2026 指南第 30 页,
+LawnMaster,Infographics,Black,#000000,"0, 0, 0",当前规范,2026 指南第 30 页,
+MX 24V,2026 主品牌色,Black,#000000,"0, 0, 0",当前规范,2026 指南第 35 页,
+MX 24V,2026 主品牌色,Grey,#8E8E8E,"142, 142, 142",当前规范,2026 指南第 35 页,
+Cleva,旧版 CLEVA 色彩规划,Cool Gray 11 C,#53565A,"83, 86, 90",旧版归档,CLEVA LOGO色彩规划-1030.pdf 第 1-2 页,旧版灰
+Cleva,旧版 CLEVA 色彩规划,PANTONE 368 C Green,#78BE20,"120, 190, 32",旧版归档,CLEVA LOGO色彩规划-1030.pdf 第 1 页,旧版绿；部分 PNG 像素约 #74BC1F / #78BC27
+Cleva,旧版 CLEVA 色彩规划,PANTONE 158 C Orange,#E87722,"232, 119, 34",旧版归档,CLEVA LOGO色彩规划-1030.pdf 第 2 页,旧版橙
+Cleva,旧版 CLEVA 色彩规划,PANTONE Black 6 C,#101820,"16, 24, 32",旧版归档,CLEVA LOGO色彩规划-1030.pdf 第 3 页,旧版近黑色
+LawnMaster,旧源文件像素色,2018 Orange,#E37226,"227, 114, 38",旧版/待确认,LawnMaster O T.png,与 2026 #FF6A13 不同
+LawnMaster,旧源文件像素色,2018 Green,#B9CB05,"185, 203, 5",旧版归档,LawnMaster G T.png,2026 指南未列绿色 Logo
+Vacmaster,旧源文件像素色,2018 Blue,#005CB9,"0, 92, 185",旧版/轻微偏差,Vacmaster B-B T.png,与 2026 #005EB8 接近但不相同
+Vacmaster Professional,子品牌色,PANTONE 143 C Yellow,#F2AF32,"242, 175, 50",独立子品牌 / 待确认,Vacmaster Pro 201908,需确认 Professional 品牌授权及适用范围
+Vacmaster Professional,子品牌色,Dark,#231815,"35, 24, 21",独立子品牌 / 待确认,Vacmaster_Pri-143C.png,
+LawnMaster,功能标识旧源文件,NoPull Blue,#1B74AB,"27, 116, 171",待确认,NoPull B T.png,2026 指南未列 NoPull

@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.2.0",
+  "total_records": 58,
+  "source_assets": 36,
+  "source_supporting_files": 6,
+  "detection_templates": 7,
+  "missing_official_assets": 9,
+  "current_or_candidate": 17,
+  "legacy_or_unconfirmed": 39,
+  "important_findings": [
+    "v0.1 仅有 7 个机器检测模板，不是完整品牌素材数据库。v0.2 已纳入全部 36 个 Logo 图片，并补充 6 个规范、矢量或辅助文件。",
+    "CLEVA-201805 中的绿色/灰色/橙色属于历史配色；2026 指南当前 Cleva 网页色为黑、白、金和灰阶。",
+    "LawnMaster 2018 橙色文件像素为 #E37226，而 2026 指南规定 #FF6A13；需要最新版官方 Logo 文件。",
+    "Vacmaster 2018 蓝色文件像素为 #005CB9，而 2026 指南规定 #005EB8；差异较小但应以最新版源文件为准。",
+    "NoPull 与 Vacmaster Professional 文件存在，但未列入 2026 主指南，已标记为待确认而非直接删除。",
+    "2026 指南中 Cleva Icon、Vacmaster Icon、EasyClean、HydroHeat、OcuMow 和 MX 24V 的正式源文件尚未收到。",
+    "2026 指南个别颜色存在 RGB/HEX 冲突，数据库已标记需品牌确认。"
+  ]
+}

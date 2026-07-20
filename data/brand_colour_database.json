@@ -1,0 +1,402 @@
+[
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": ""
+  },
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "White",
+    "hex": "#FFFFFF",
+    "rgb": "255, 255, 255",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": ""
+  },
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "Gold",
+    "hex": "#C8A768",
+    "rgb": "200, 167, 104",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": "用于促销或 Add to basket 等重点提示"
+  },
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "Dark Grey",
+    "hex": "#7A7A7A",
+    "rgb": "122, 122, 122",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": ""
+  },
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "Mid Grey",
+    "hex": "#ABABAB",
+    "rgb": "171, 171, 171",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": ""
+  },
+  {
+    "brand": "Cleva",
+    "group": "2026 核心网页色",
+    "name": "Light Grey",
+    "hex": "#F2F2F2",
+    "rgb": "242, 242, 242",
+    "status": "当前规范",
+    "source": "2026 指南第 6 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "2026 主品牌色",
+    "name": "Vacmaster Blue",
+    "hex": "#005EB8",
+    "rgb": "0, 94, 184",
+    "status": "当前规范",
+    "source": "2026 指南第 14 页",
+    "notes": "公司旧文件主蓝像素常见为 #005CB9，存在版本差异"
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "2026 主品牌色",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 14 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "系列/功能 Logo",
+    "name": "Feature Grey",
+    "hex": "#8B9091",
+    "rgb": "139, 144, 145",
+    "status": "当前规范",
+    "source": "2026 指南第 15 页",
+    "notes": "EasyClean 辅助灰"
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Premium Floorcare",
+    "name": "Premium Blue 1",
+    "hex": "#1A3E74",
+    "rgb": "26, 62, 116",
+    "status": "当前规范",
+    "source": "2026 指南第 19 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Premium Floorcare",
+    "name": "Premium Blue 2",
+    "hex": "#0F1B29",
+    "rgb": "15, 27, 41",
+    "status": "当前规范",
+    "source": "2026 指南第 19 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Premium Floorcare",
+    "name": "Premium Blue 3",
+    "hex": "#1F3751",
+    "rgb": "31, 55, 81",
+    "status": "当前规范",
+    "source": "2026 指南第 19 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Light Grey",
+    "hex": "#F2F2F2",
+    "rgb": "242, 242, 242",
+    "status": "当前规范（已规范化）",
+    "source": "2026 指南第 20 页",
+    "notes": "指南写成 #f2f2f2f2，疑似 8 位 HEX/排版错误；此处按 RGB 规范为 #F2F2F2"
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Blue",
+    "hex": "#005EB8",
+    "rgb": "0, 94, 184",
+    "status": "当前规范",
+    "source": "2026 指南第 20 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Grass Green",
+    "hex": "#8BBF5F",
+    "rgb": "139, 191, 95",
+    "status": "当前规范",
+    "source": "2026 指南第 20 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Brown Overlay",
+    "hex": "#9A8479",
+    "rgb": "154, 132, 121",
+    "status": "需品牌确认",
+    "source": "2026 指南第 20 页",
+    "notes": "指南 RGB 为 154/132/121，但 HEX 误重复为 #8BBF5F；此处按 RGB 换算 #9A8479"
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Highlight Yellow",
+    "hex": "#F2AF32",
+    "rgb": "242, 175, 50",
+    "status": "当前规范",
+    "source": "2026 指南第 20 页",
+    "notes": ""
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "Infographics",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 20 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "2026 主品牌色",
+    "name": "LawnMaster Orange",
+    "hex": "#FF6A13",
+    "rgb": "255, 106, 19",
+    "status": "当前规范",
+    "source": "2026 指南第 25 页",
+    "notes": "公司 2018 PNG 为 #E37226，不等于 2026 指南色"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "2026 主品牌色",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 25 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Premium Garden",
+    "name": "Light Grey",
+    "hex": "#9F9F9F",
+    "rgb": "159, 159, 159",
+    "status": "当前规范",
+    "source": "2026 指南第 29 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Premium Garden",
+    "name": "Dark Grey",
+    "hex": "#424242",
+    "rgb": "65, 65, 65",
+    "status": "当前规范",
+    "source": "2026 指南第 29 页",
+    "notes": "PDF 文字 RGB 显示 65/65/65，对应 #414141；指南同时写 #424242，需品牌确认细微差异"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Light Grey",
+    "hex": "#F2F2F2",
+    "rgb": "242, 242, 242",
+    "status": "当前规范（已规范化）",
+    "source": "2026 指南第 30 页",
+    "notes": "指南写成 #f2f2f2f2，按 RGB 规范化"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Grass Green",
+    "hex": "#8BBF5F",
+    "rgb": "139, 191, 95",
+    "status": "当前规范",
+    "source": "2026 指南第 30 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Dark Grey",
+    "hex": "#4D4D4D",
+    "rgb": "77, 77, 77",
+    "status": "当前规范",
+    "source": "2026 指南第 30 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Brown",
+    "hex": "#A67C52",
+    "rgb": "156, 124, 82",
+    "status": "需品牌确认",
+    "source": "2026 指南第 30 页",
+    "notes": "RGB 156/124/82 实际换算 #9C7C52，指南写 #A67C52；存在差异"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Orange",
+    "hex": "#FF6A13",
+    "rgb": "255, 106, 19",
+    "status": "当前规范",
+    "source": "2026 指南第 30 页",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "Infographics",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 30 页",
+    "notes": ""
+  },
+  {
+    "brand": "MX 24V",
+    "group": "2026 主品牌色",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": "0, 0, 0",
+    "status": "当前规范",
+    "source": "2026 指南第 35 页",
+    "notes": ""
+  },
+  {
+    "brand": "MX 24V",
+    "group": "2026 主品牌色",
+    "name": "Grey",
+    "hex": "#8E8E8E",
+    "rgb": "142, 142, 142",
+    "status": "当前规范",
+    "source": "2026 指南第 35 页",
+    "notes": ""
+  },
+  {
+    "brand": "Cleva",
+    "group": "旧版 CLEVA 色彩规划",
+    "name": "Cool Gray 11 C",
+    "hex": "#53565A",
+    "rgb": "83, 86, 90",
+    "status": "旧版归档",
+    "source": "CLEVA LOGO色彩规划-1030.pdf 第 1-2 页",
+    "notes": "旧版灰"
+  },
+  {
+    "brand": "Cleva",
+    "group": "旧版 CLEVA 色彩规划",
+    "name": "PANTONE 368 C Green",
+    "hex": "#78BE20",
+    "rgb": "120, 190, 32",
+    "status": "旧版归档",
+    "source": "CLEVA LOGO色彩规划-1030.pdf 第 1 页",
+    "notes": "旧版绿；部分 PNG 像素约 #74BC1F / #78BC27"
+  },
+  {
+    "brand": "Cleva",
+    "group": "旧版 CLEVA 色彩规划",
+    "name": "PANTONE 158 C Orange",
+    "hex": "#E87722",
+    "rgb": "232, 119, 34",
+    "status": "旧版归档",
+    "source": "CLEVA LOGO色彩规划-1030.pdf 第 2 页",
+    "notes": "旧版橙"
+  },
+  {
+    "brand": "Cleva",
+    "group": "旧版 CLEVA 色彩规划",
+    "name": "PANTONE Black 6 C",
+    "hex": "#101820",
+    "rgb": "16, 24, 32",
+    "status": "旧版归档",
+    "source": "CLEVA LOGO色彩规划-1030.pdf 第 3 页",
+    "notes": "旧版近黑色"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "旧源文件像素色",
+    "name": "2018 Orange",
+    "hex": "#E37226",
+    "rgb": "227, 114, 38",
+    "status": "旧版/待确认",
+    "source": "LawnMaster O T.png",
+    "notes": "与 2026 #FF6A13 不同"
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "旧源文件像素色",
+    "name": "2018 Green",
+    "hex": "#B9CB05",
+    "rgb": "185, 203, 5",
+    "status": "旧版归档",
+    "source": "LawnMaster G T.png",
+    "notes": "2026 指南未列绿色 Logo"
+  },
+  {
+    "brand": "Vacmaster",
+    "group": "旧源文件像素色",
+    "name": "2018 Blue",
+    "hex": "#005CB9",
+    "rgb": "0, 92, 185",
+    "status": "旧版/轻微偏差",
+    "source": "Vacmaster B-B T.png",
+    "notes": "与 2026 #005EB8 接近但不相同"
+  },
+  {
+    "brand": "Vacmaster Professional",
+    "group": "子品牌色",
+    "name": "PANTONE 143 C Yellow",
+    "hex": "#F2AF32",
+    "rgb": "242, 175, 50",
+    "status": "独立子品牌 / 待确认",
+    "source": "Vacmaster Pro 201908",
+    "notes": "需确认 Professional 品牌授权及适用范围"
+  },
+  {
+    "brand": "Vacmaster Professional",
+    "group": "子品牌色",
+    "name": "Dark",
+    "hex": "#231815",
+    "rgb": "35, 24, 21",
+    "status": "独立子品牌 / 待确认",
+    "source": "Vacmaster_Pri-143C.png",
+    "notes": ""
+  },
+  {
+    "brand": "LawnMaster",
+    "group": "功能标识旧源文件",
+    "name": "NoPull Blue",
+    "hex": "#1B74AB",
+    "rgb": "27, 116, 171",
+    "status": "待确认",
+    "source": "NoPull B T.png",
+    "notes": "2026 指南未列 NoPull"
+  }
+]

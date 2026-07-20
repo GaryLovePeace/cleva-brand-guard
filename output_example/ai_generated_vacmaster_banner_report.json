@@ -1,0 +1,458 @@
+{
+  "schema_version": "0.2.0",
+  "overall_status": "REVIEW",
+  "brands_checked": [
+    "Vacmaster"
+  ],
+  "channel": "不检查 Logo 最小像素尺寸（推荐）",
+  "engineering_min_logo_width_px": 0,
+  "ocr_language": "eng+deu",
+  "image": {
+    "width": 1514,
+    "height": 695
+  },
+  "summary": {
+    "logo_pass": 0,
+    "logo_review": 1,
+    "logo_fail": 0,
+    "ocr_findings": 1,
+    "font_review": 0
+  },
+  "logos": [
+    {
+      "brand": "Vacmaster",
+      "reference": "Vacmaster secondary white",
+      "reference_file": "vacmaster_secondary_white.png",
+      "shape_score": 0.6718,
+      "color_score": 0.4927,
+      "final_score": 0.6658,
+      "map_type": "bright_local",
+      "aspect_factor": 1.1,
+      "dominant_colors": [
+        "#EEF1F2",
+        "#1D2F3F",
+        "#8F98A1"
+      ],
+      "legacy_palette_match": "Vacmaster Professional 黄黑子品牌",
+      "legacy_palette_score": 0.1326,
+      "bbox": [
+        69,
+        29,
+        405,
+        111
+      ],
+      "id": "LOGO-01",
+      "status": "REVIEW",
+      "width_px": 336,
+      "height_px": 82,
+      "aspect_deviation_pct": 10.0,
+      "legacy_palette_likely": false,
+      "safe_space": {
+        "required_px": 16,
+        "margins_px": {
+          "left": 69,
+          "top": 29,
+          "right": 1109,
+          "bottom": 584
+        },
+        "edge_density_near_logo": 0.0058,
+        "edge_clear": true,
+        "nearby_clear": true,
+        "pass": true
+      },
+      "issues": [
+        "Logo 轮廓未达到自动通过阈值，建议人工复核字形、图标和间距。",
+        "Logo 颜色与当前允许色板差异较大，或背景干扰较强。",
+        "疑似存在纵向拉伸或压缩，比例系数为 1.10×。"
+      ]
+    }
+  ],
+  "ocr_words": [
+    {
+      "text": "{Q}",
+      "confidence": 36.9,
+      "bbox": [
+        618,
+        34,
+        664,
+        75
+      ]
+    },
+    {
+      "text": "HOME",
+      "confidence": 95.5,
+      "bbox": [
+        687,
+        47,
+        760,
+        66
+      ]
+    },
+    {
+      "text": "oP",
+      "confidence": 29.8,
+      "bbox": [
+        818,
+        32,
+        870,
+        78
+      ]
+    },
+    {
+      "text": "pets",
+      "confidence": 76.1,
+      "bbox": [
+        890,
+        47,
+        950,
+        66
+      ]
+    },
+    {
+      "text": "Cm)",
+      "confidence": 45.3,
+      "bbox": [
+        1023,
+        54,
+        1066,
+        63
+      ]
+    },
+    {
+      "text": "AUTO",
+      "confidence": 96.3,
+      "bbox": [
+        1094,
+        47,
+        1162,
+        66
+      ]
+    },
+    {
+      "text": "@",
+      "confidence": 51.1,
+      "bbox": [
+        1236,
+        32,
+        1284,
+        77
+      ]
+    },
+    {
+      "text": "ouTooorR",
+      "confidence": 40.7,
+      "bbox": [
+        1304,
+        47,
+        1431,
+        66
+      ]
+    },
+    {
+      "text": "©",
+      "confidence": 96.4,
+      "bbox": [
+        62,
+        33,
+        128,
+        109
+      ]
+    },
+    {
+      "text": "Vacmaster'",
+      "confidence": 81.0,
+      "bbox": [
+        140,
+        48,
+        406,
+        114
+      ]
+    },
+    {
+      "text": "%",
+      "confidence": 84.6,
+      "bbox": [
+        759,
+        123,
+        781,
+        140
+      ]
+    },
+    {
+      "text": "REINIGEN",
+      "confidence": 96.6,
+      "bbox": [
+        64,
+        145,
+        431,
+        213
+      ]
+    },
+    {
+      "text": "fe",
+      "confidence": 33.6,
+      "bbox": [
+        560,
+        163,
+        651,
+        217
+      ]
+    },
+    {
+      "text": "dk",
+      "confidence": 21.3,
+      "bbox": [
+        668,
+        167,
+        718,
+        201
+      ]
+    },
+    {
+      "text": "N",
+      "confidence": 20.7,
+      "bbox": [
+        864,
+        183,
+        878,
+        194
+      ]
+    },
+    {
+      "text": "=a",
+      "confidence": 76.6,
+      "bbox": [
+        611,
+        252,
+        637,
+        262
+      ]
+    },
+    {
+      "text": "OHNE",
+      "confidence": 96.2,
+      "bbox": [
+        63,
+        231,
+        285,
+        299
+      ]
+    },
+    {
+      "text": "Fi",
+      "confidence": 41.5,
+      "bbox": [
+        508,
+        252,
+        574,
+        323
+      ]
+    },
+    {
+      "text": "/",
+      "confidence": 82.5,
+      "bbox": [
+        708,
+        232,
+        734,
+        319
+      ]
+    },
+    {
+      "text": "\"Al",
+      "confidence": 21.9,
+      "bbox": [
+        627,
+        317,
+        672,
+        348
+      ]
+    },
+    {
+      "text": "RER",
+      "confidence": 43.5,
+      "bbox": [
+        1443,
+        340,
+        1485,
+        346
+      ]
+    },
+    {
+      "text": "GRENZEN.",
+      "confidence": 93.2,
+      "bbox": [
+        63,
+        316,
+        446,
+        384
+      ]
+    },
+    {
+      "text": "/",
+      "confidence": 88.6,
+      "bbox": [
+        501,
+        325,
+        525,
+        371
+      ]
+    },
+    {
+      "text": "Va",
+      "confidence": 67.9,
+      "bbox": [
+        843,
+        264,
+        1017,
+        385
+      ]
+    },
+    {
+      "text": "3",
+      "confidence": 43.9,
+      "bbox": [
+        1380,
+        347,
+        1412,
+        384
+      ]
+    },
+    {
+      "text": "Überall",
+      "confidence": 96.9,
+      "bbox": [
+        64,
+        439,
+        162,
+        472
+      ]
+    },
+    {
+      "text": "Sauber",
+      "confidence": 93.3,
+      "bbox": [
+        172,
+        446,
+        270,
+        472
+      ]
+    },
+    {
+      "text": "-",
+      "confidence": 83.4,
+      "bbox": [
+        278,
+        459,
+        297,
+        463
+      ]
+    },
+    {
+      "text": "u.",
+      "confidence": 1.8,
+      "bbox": [
+        620,
+        485,
+        697,
+        496
+      ]
+    },
+    {
+      "text": "Drinnen",
+      "confidence": 93.3,
+      "bbox": [
+        64,
+        483,
+        172,
+        509
+      ]
+    },
+    {
+      "text": "&",
+      "confidence": 93.3,
+      "bbox": [
+        182,
+        484,
+        201,
+        509
+      ]
+    },
+    {
+      "text": "Draußen.",
+      "confidence": 96.7,
+      "bbox": [
+        210,
+        483,
+        335,
+        509
+      ]
+    },
+    {
+      "text": "a",
+      "confidence": 53.7,
+      "bbox": [
+        761,
+        406,
+        885,
+        529
+      ]
+    },
+    {
+      "text": "a",
+      "confidence": 27.5,
+      "bbox": [
+        602,
+        544,
+        647,
+        553
+      ]
+    },
+    {
+      "text": "ur",
+      "confidence": 27.7,
+      "bbox": [
+        702,
+        564,
+        746,
+        580
+      ]
+    },
+    {
+      "text": "ER",
+      "confidence": 28.3,
+      "bbox": [
+        829,
+        585,
+        908,
+        613
+      ]
+    }
+  ],
+  "ocr_findings": [
+    {
+      "type": "LOW_OCR_CONFIDENCE",
+      "severity": "MEDIUM",
+      "text": "ouTooorR",
+      "bbox": [
+        1304,
+        47,
+        1431,
+        66
+      ],
+      "message": "OCR 置信度较低，请检查是否存在 AI 字形变形、拼写错误或可读性问题。"
+    }
+  ],
+  "font_findings": [
+    {
+      "status": "NOT_RUN",
+      "message": "未上传公司授权的 TTF/OTF 字体，因此未执行字体家族轮廓比对；OCR 可读性检查仍已运行。"
+    }
+  ],
+  "limitations": [
+    "模板匹配对清晰、正视、尺寸较大的 Logo 最可靠；产品机身上的小 Logo、曲面 Logo、遮挡或强透视 Logo 仍可能需要人工复核。",
+    "品牌指南中的 25 mm 属于物理尺寸。没有最终输出尺寸与 DPI 时无法严谨换算成像素；界面中的渠道像素阈值只是可选工程参考值，不是正式品牌规则。",
+    "字体检测仅在上传授权字体后进行位图轮廓比对，不能百分之百证明字体家族。",
+    "数据库中保留旧版与待确认素材用于历史图片比对；旧素材被收录不代表其可用于 2026 新发布内容。"
+  ]
+}
